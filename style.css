@@ -1,0 +1,97 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fdf6f9;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+}
+
+.cv {
+    background: white;
+    width: 100%;
+    max-width: 850px;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #f8c8dc;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 10px 0 5px;
+    font-size: 28px;
+    color: #c2185b;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+/* Contact */
+.contact-row {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.contact-item {
+    background: #fce4ec;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.contact-item a {
+    text-decoration: none;
+    color: #c2185b;
+}
+
+.contact-item i {
+    margin-right: 6px;
+}
+
+/* Sections */
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #c2185b;
+    border-bottom: 2px solid #f8c8dc;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Boxes */
+.box {
+    background: #fdf0f5;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.box span {
+    font-size: 13px;
+    color: gray;
+}
+
+/* Lists */
+.skills {
+    padding-left: 20px;
+}
